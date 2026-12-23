@@ -18,7 +18,7 @@ layout: default
   <li class="row__post">
     <div class="row__title">
       {{ concert.title }}
-      {% if concert.support %}
+      {% if concert.support != "" %}
       (support: {{ concert.support }})
       {% endif %}
     </div>
@@ -27,7 +27,7 @@ layout: default
     </div>
     <div class="row__venue">
       {{ concert.venue }}
-      {% if concert.festival %}
+      {% if concert.festival != "" %}
       ({{ concert.festival }})
       {% endif %}
     </div>
